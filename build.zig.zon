@@ -1,0 +1,7 @@
+.{
+    .name = .tty_scenes,
+    .version = "0.1.0",
+    .fingerprint = 0x1bf6e0250e3384a4,
+    .minimum_zig_version = "0.17.0",
+    .paths = .{ "build.zig", "build.zig.zon", "src", "LICENSE", "README.md" },
+}
